@@ -1,0 +1,7 @@
+node_modules/
+allure-results/
+reports/
+apps/
+.env
+.DS_Store
+*.log

@@ -1,0 +1,42 @@
+{
+  "name": "banco-carrefour-mobile-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automacao de testes mobile para o desafio Banco Carrefour usando WebdriverIO, Appium, Mocha, Chai e Allure.",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check-js.mjs",
+    "app:download": "node scripts/download-demo-app.mjs",
+    "appium:driver:android": "appium driver install uiautomator2",
+    "appium:driver:ios": "appium driver install xcuitest",
+    "test": "npm run test:android",
+    "test:android": "wdio run ./config/wdio.android.conf.js",
+    "test:ios": "wdio run ./config/wdio.ios.conf.js",
+    "test:browserstack:android": "wdio run ./config/wdio.browserstack.android.conf.js",
+    "test:browserstack:ios": "wdio run ./config/wdio.browserstack.ios.conf.js",
+    "report:generate": "allure generate allure-results --clean -o reports/allure-report",
+    "report:open": "allure open reports/allure-report"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "overrides": {
+    "serialize-javascript": "7.0.5"
+  },
+  "devDependencies": {
+    "@wdio/allure-reporter": "^9.27.1",
+    "@wdio/appium-service": "^9.27.1",
+    "@wdio/browserstack-service": "^9.27.1",
+    "@wdio/cli": "^9.27.1",
+    "@wdio/local-runner": "^9.27.1",
+    "@wdio/mocha-framework": "^9.27.1",
+    "@wdio/spec-reporter": "^9.27.1",
+    "allure-commandline": "^2.40.0",
+    "appium": "^3.4.2",
+    "appium-uiautomator2-driver": "^7.2.2",
+    "appium-xcuitest-driver": "^11.2.3",
+    "chai": "^6.2.2",
+    "dotenv": "^17.4.2",
+    "webdriverio": "^9.27.1"
+  }
+}

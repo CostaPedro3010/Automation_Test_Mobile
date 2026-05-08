@@ -1,0 +1,24 @@
+{
+  "validLogin": {
+    "email": "test@webdriver.io",
+    "password": "Test1234!"
+  },
+  "validSignUp": {
+    "email": "candidate@bancocarrefour.com",
+    "password": "Test1234!",
+    "repeatPassword": "Test1234!"
+  },
+  "invalidEmail": {
+    "email": "candidate",
+    "password": "Test1234!"
+  },
+  "shortPassword": {
+    "email": "candidate@bancocarrefour.com",
+    "password": "123"
+  },
+  "passwordMismatch": {
+    "email": "candidate@bancocarrefour.com",
+    "password": "Test1234!",
+    "repeatPassword": "Other1234!"
+  }
+}
